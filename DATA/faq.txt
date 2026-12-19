@@ -1,0 +1,47 @@
+Topic|Keywords|Question|Answer
+General|sports complex about facilities games offer sports available what|What is the Sports Complex and what sports do you offer?|The Sports Complex offers futsal, football, cricket, badminton, table tennis and snooker. Ask about any sport, or type 'book' to reserve a slot.
+General|open opening hours timing time daily close closing working|What are the opening hours?|We are open every day from 8 AM to 11 PM. The last booking starts at 10 PM.
+General|location address located find directions map reach|Where is the Sports Complex located?|We are on the main campus road, next to the car park (sample address). Ask at the front desk for directions.
+Facilities|parking park car bike motorcycle vehicle|Is parking available?|Yes. Free parking for cars and bikes is available near the entrance.
+Facilities|washroom toilet changing room shower water canteen drinking facilities facility|What facilities are available?|Changing rooms, washrooms, drinking water and a small canteen are available for all players.
+Contact|contact phone number call email reach front desk reception help|How can I contact the front desk?|Call the front desk on 0300-0000000 (sample number) or visit the reception between 8 AM and 11 PM.
+Booking|book reserve booking how process steps slot make|How do I book a slot?|Type 'book' and I will ask your name, phone number, ground, date, time and number of players. Your booking is saved straight away. Each slot is 1 hour.
+Booking|slot duration hour long length minutes one|How long is one slot?|Each slot is 1 hour and starts on the hour, from 8 AM to 10 PM.
+Booking|advance ahead days early far future when book|How many days in advance can I book?|You can book from today up to 60 days ahead. A slot that has already started cannot be booked.
+Booking|free availability available check empty open slot|How do I check if a slot is free?|Type 'book'. After you choose the ground and date, I show all free slots for that day.
+Booking|team players share split divide cost group person each player pay per|How is the cost shared between players?|Tell me how many players are in your team when you book. I divide the total price equally and show what each player pays.
+Booking|view my bookings check status reservations see list|How can I see my bookings?|Type 'my bookings' and enter your phone number to see all bookings made with it.
+Booking|maximum players capacity limit many allowed number team size|How many players are allowed per booking?|Futsal 14, football 22, cricket nets 12, cricket ground 22, badminton 4, table tennis 4 and snooker 4 players.
+Cancellation|cancel cancellation booking how|How do I cancel a booking?|Type 'cancel', then enter your booking ID and phone number. The slot becomes free again immediately.
+Cancellation|refund policy money back return charged|Can I get a refund after cancelling?|You pay at the front desk, so nothing is charged online. Please cancel at least 2 hours before your slot so others can use it.
+Cancellation|change reschedule move modify edit time date|Can I change the time of my booking?|Cancel the old booking and make a new one. It takes less than a minute.
+Payments|payment pay cash card online method how|How do I pay?|Pay at the front desk before your slot, by cash or card. Online payment is not available.
+Payments|discount offer student membership member package deal cheaper|Do you have discounts or memberships?|Not at the moment. You can save by splitting the cost between all players in your team.
+Prices|price prices rate rates cost fee charges much pricing all how|How much does a booking cost?|Prices are per hour, off-peak (before 5 PM) / peak (from 5 PM): futsal Rs 2500/4000, football Rs 5000/7000, cricket nets Rs 1500/2500, cricket ground Rs 8000/12000, badminton Rs 800/1200, table tennis Rs 500/800, snooker Rs 600/1000.
+Prices|peak offpeak off-peak when evening morning higher cheaper rates hours|What are peak hours?|Peak hours are 5 PM to 11 PM. Slots before 5 PM are off-peak and cheaper.
+Futsal|futsal indoor court overview about play five side timing time hour open|Tell me about futsal|Futsal is played on our futsal court, usually 5 players a side. A booking allows up to 14 players on the court. It is open from 8 AM to 11 PM. Type 'book' to reserve.
+Futsal|futsal price cost fee charge rate much evening morning peak|How much does futsal cost?|Futsal Court: Rs 2500 per hour before 5 PM and Rs 4000 per hour from 5 PM.
+Futsal|futsal rules shoes equipment ball bring wear need bibs|What do I need to bring for futsal?|Bring non-marking indoor shoes. The ball is provided and bibs are available at the front desk.
+Football|football soccer ground pitch overview about play timing time hour open|Tell me about football|Our football ground fits up to 22 players (11 a side) and is open from 8 AM to 11 PM. Type 'book' to reserve it.
+Football|football soccer price cost fee charge rate much evening morning peak|How much does football cost?|Football Ground: Rs 5000 per hour before 5 PM and Rs 7000 per hour from 5 PM.
+Football|football soccer rules shoes studs equipment ball bring wear need|What do I need to bring for football?|Wear football shoes or sports shoes. The ball and goal posts are provided. Metal studs are not allowed.
+Cricket|cricket nets ground pitch overview about play timing time hour open|Tell me about cricket|We have cricket nets for practice (up to 12 players) and a full cricket ground (up to 22 players). Both are open from 8 AM to 11 PM.
+Cricket|cricket price cost fee charge rate much nets ground evening morning peak|How much does cricket cost?|Cricket Nets: Rs 1500 per hour before 5 PM and Rs 2500 from 5 PM. Cricket Ground: Rs 8000 per hour before 5 PM and Rs 12000 from 5 PM.
+Cricket|cricket rules bat ball pads helmet equipment bring hard tape need wear|What are the cricket rules and equipment?|Hard-ball cricket is allowed only in the nets with pads and helmets. The ground is for tape-ball or tennis-ball matches. Stumps are provided; bring your own bats.
+Badminton|badminton court shuttle overview about play timing time hour open|Tell me about badminton|Our indoor badminton court takes up to 4 players (doubles) and is open from 8 AM to 11 PM.
+Badminton|badminton price cost fee charge rate much evening morning peak|How much does badminton cost?|Badminton Court: Rs 800 per hour before 5 PM and Rs 1200 per hour from 5 PM.
+Badminton|badminton rackets racket shuttle shuttlecock equipment rent bring need rules shoes|What do I need to bring for badminton?|Rackets can be rented for Rs 100 each and shuttlecocks cost Rs 150 per pack. Wear non-marking indoor shoes.
+Table Tennis|table tennis ping pong tennis overview about play timing time hour open|Tell me about table tennis|We have one table tennis table for up to 4 players, open from 8 AM to 11 PM.
+Table Tennis|table tennis ping pong tennis price cost fee charge rate much evening morning peak|How much does table tennis cost?|Table Tennis: Rs 500 per hour before 5 PM and Rs 800 per hour from 5 PM.
+Table Tennis|table tennis ping pong tennis bat bats paddle ball equipment rent bring rules need|What do I need for table tennis?|Bats and balls are available at the front desk. Please do not lean on the table.
+Snooker|snooker billiards table cue overview about play timing time hour open|Tell me about snooker|Our snooker table takes up to 4 players and is open from 8 AM to 11 PM.
+Snooker|snooker billiards price cost fee charge rate much evening morning peak|How much does snooker cost?|Snooker Table: Rs 600 per hour before 5 PM and Rs 1000 per hour from 5 PM.
+Snooker|snooker billiards cues balls equipment rules age bring need|What are the snooker rules?|Cues and balls are provided. Players under 15 must be with an adult. Please handle the cloth with care.
+Events|event events tournament tournaments competition league happening|Do you organise tournaments?|Yes. We run a futsal league and a cricket tournament every term. Registration opens two weeks before the start.
+Events|register registration team tournament enter join sign how entry fee captain|How do I register a team for a tournament?|Register at the front desk with your team name, captain name and phone number. The entry fee is Rs 5000 per team.
+Events|next upcoming date schedule when tournament event start|When is the next tournament?|The next futsal league starts on the first Saturday of next month. The exact dates are on the notice board at the front desk.
+Rules|rules dress code clothing wear sports shoes allowed uniform|What is the dress code?|Sports clothes and proper sports shoes are required. Outdoor shoes are not allowed on indoor courts.
+Rules|rules food drinks smoking eat bring outside allowed|Can I bring food or drinks?|Water bottles are fine. Outside food is not allowed on the courts, and smoking is not permitted anywhere in the complex.
+Rules|late arrival minutes grace wait show arrive|What if I arrive late?|Your slot still ends on time. We hold a slot for 15 minutes, after that it may be given to walk-in players.
+Rules|children kids child age minimum under young|Can children play?|Children under 12 must be accompanied by an adult.
+Equipment|equipment rent rental hire gear shoes racket bat ball available borrow|Can I rent equipment?|Yes. At the front desk: badminton rackets Rs 100, cricket bats Rs 150 and indoor shoes Rs 200 per hour (sample prices).

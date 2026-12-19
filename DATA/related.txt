@@ -1,0 +1,35 @@
+TopicA|TopicB
+Futsal|Prices
+Futsal|Football
+Futsal|Booking
+Futsal|Events
+Futsal|Equipment
+Football|Prices
+Football|Booking
+Football|Equipment
+Cricket|Prices
+Cricket|Booking
+Cricket|Events
+Cricket|Equipment
+Badminton|Prices
+Badminton|Table Tennis
+Badminton|Snooker
+Badminton|Equipment
+Table Tennis|Prices
+Table Tennis|Snooker
+Table Tennis|Equipment
+Snooker|Prices
+Snooker|Rules
+Booking|Prices
+Booking|Payments
+Booking|Cancellation
+Booking|General
+Cancellation|Payments
+Prices|Payments
+Events|Booking
+Events|Rules
+Rules|Equipment
+Rules|General
+General|Facilities
+General|Contact
+Facilities|Equipment
