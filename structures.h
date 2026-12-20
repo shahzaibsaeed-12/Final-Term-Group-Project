@@ -38,3 +38,23 @@ vector<string> split(string text, char separator) {
     parts.push_back(current);
     return parts;
 }
+
+bool isNumber(string s) {
+    if (s.empty()) return false;
+    for (char c : s)
+        if (!isdigit((unsigned char)c)) return false;
+    return true;
+}
+
+string onlyDigits(string s) {
+    string result = "";
+    for (char c : s)
+        if (isdigit((unsigned char)c)) result += c;
+    return result;
+}
+
+bool contains(vector<string> list, string word) {
+    for (string w : list)
+        if (w == word) return true;
+    return false;
+}
