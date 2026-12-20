@@ -361,6 +361,145 @@ class Chatbot {
         }
     }
 
+    void doBooking() {
+        say("Sure, let's book a slot. (Type 'stop' at any time to quit.)");
+
+        string name, phone;
+        int groundId, date, hour, players;
+        if (!askName(name) || !askPhone(phone) || !askGround(groundId) || !askDate(groundId, date) ||
+            !askHour(groundId, date, hour) || !askPlayers(groundId, players)) {
+            say(stoppedText());
+            return;
+        }
+
+        Ground* g = bookings.findGround(groundId);
+        double total = g->rateForHour(hour);
+        string summary = "Please check your booking:\n";
+        summary += "  Name:    " + name + "\n";
+        summary += "  Phone:   " + phone + "\n";
+        summary += "  Ground:  " + g->getName() + "\n";
+        summary += "  Date:    " + dateText(date) + "\n";
+        summary += "  Time:    " + hourText(hour) + " - " + hourText(hour + 1) + (g->isPeak(hour) ? " (peak rate)" : " (off-peak rate)") + "\n";
+        summary += "  Players: " + to_string(players) + "\n";
+        summary += "  Total:   " + money(total);
+        if (players > 1) summary += " (" + money(bookings.splitCost(total, players)) + " per player)";
+
+        string answer = askYesNo(summary + "\nConfirm this booking? (yes/no)");
+        if (answer == "stop") {
+            say(stoppedText());
+            return;
+        }
+        if (answer == "no") {
+            say("Okay, nothing was booked. Type 'book' to start again.");
+            return;
+        }
+
+        string error;
+        int position = bookings.createBooking(name, phone, groundId, date, hour, players, error);
+        if (position == -1) {
+            say("Sorry, I could not save the booking: " + error);
+            return;
+        }
+        Booking& b = bookings.getBooking(position);
+        string reply = "Booking confirmed!\n  " + bookingLine(b) + "\n";
+        if (b.getPlayers() > 1) reply += "  Each player pays " + money(b.getPerPlayer()) + ".\n";
+        reply += "It is saved in bookings.csv. Please pay at the front desk. Keep your booking ID and phone number to cancel.";
+        say(reply);
+    }
+
+    void doCancel() {
+        say("Okay, let's cancel a booking. (Type 'stop' to quit.)");
+
+        int position = -1;
+        string problem = "";
+        while (position == -1) {
+            string answer = ask(problem + "What is your booking ID?");
+            if (answer == "stop") {
+                say(stoppedText());
+                return;
+            }
+            int found = (isNumber(answer) && answer.size() <= 9) ? bookings.findBooking(atoi(answer.c_str())) : -1;
+            if (found == -1) problem = "I could not find a booking with that ID.\n";
+            else if (!bookings.getBooking(found).isActive()) problem = "That booking is already cancelled.\n";
+            else position = found;
+        }
+        Booking& b = bookings.getBooking(position);
+
+        string phone = "";
+        problem = "";
+        while (phone == "") {
+            string answer = ask(problem + "Please enter the phone number used for the booking.");
+            if (answer == "stop") {
+                say(stoppedText());
+                return;
+            }
+            string clean = bookings.cleanPhone(answer);
+            if (clean != "" && clean == b.getPhone()) phone = clean;
+            else problem = "That phone number does not match this booking.\n";
+        }
+
+        string answer = askYesNo(bookingLine(b) + "\nCancel this booking? (yes/no)");
+        if (answer == "stop") {
+            say(stoppedText());
+            return;
+        }
+        if (answer == "no") {
+            say("Okay, your booking was kept.");
+            return;
+        }
+        string error;
+        if (bookings.cancelBooking(b.getId(), phone, error)) say("Your booking was cancelled and the slot is free again.");
+        else say("Sorry, I could not cancel it: " + error);
+    }
+
+    void doView() {
+        string phone;
+        if (!askPhone(phone)) {
+            say(stoppedText());
+            return;
+        }
+        vector<int> found = bookings.bookingsOfPhone(phone);
+        if (found.empty()) {
+            say("I found no bookings for that phone number.");
+            return;
+        }
+        string reply = "Your bookings:";
+        for (int position : found) reply += "\n  " + bookingLine(bookings.getBooking(position));
+        say(reply);
+    }
+
+    void handleMessage(string message) {
+        vector<string> tokens = kb.tokenize(message);
+
+        bool has[8] = {false};
+        for (string t : tokens) {
+            int command = commands.find(t);
+            if (command > 0) has[command] = true;
+        }
+
+        bool isQuestion = (message.find('?') != string::npos) || (!tokens.empty() && contains(questionWords, tokens[0]));
+        int n = (int)tokens.size();
+
+        if (has[CMD_EXIT] && n <= 3) {
+            finished = true;
+            say("Goodbye! Have a great game.");
+        } else if (has[CMD_HELP] && n <= 3) {
+            say(helpText());
+        } else if (has[CMD_GREET] && n <= 3) {
+            say(welcomeText());
+        } else if (has[CMD_THANKS] && n <= 4) {
+            say("You're welcome!");
+        } else if (has[CMD_VIEW] && !isQuestion) {
+            doView();
+        } else if (has[CMD_CANCEL] && !isQuestion) {
+            doCancel();
+        } else if (has[CMD_BOOK] && !isQuestion) {
+            doBooking();
+        } else {
+            answerQuestion(message, tokens);
+        }
+    }
+
 public:
     Chatbot() {
         finished = false;
@@ -387,4 +526,17 @@ public:
     }
 
     bool load(string folder) { return kb.load(folder) && bookings.load(folder); }
+
+    void run() {
+        cout << "==============================================\n"
+             << "   SPORTS COMPLEX HELPDESK\n"
+             << "==============================================\n";
+        say(welcomeText());
+        while (!finished) {
+            string line = readLine();
+            if (inputEnded) break;
+            if (line == "") say("Please type a question, or 'help' to see what I can do.");
+            else handleMessage(line);
+        }
+    }
 };
