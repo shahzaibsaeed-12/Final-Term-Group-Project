@@ -58,3 +58,75 @@ bool contains(vector<string> list, string word) {
         if (w == word) return true;
     return false;
 }
+
+bool readTable(string path, char separator, int columns, vector<vector<string>>& rows) {
+    ifstream file(path);
+    if (!file) return false;
+    rows.clear();
+    string line;
+    getline(file, line);
+    while (getline(file, line)) {
+        if (!line.empty() && line.back() == '\r') line.pop_back();
+        vector<string> parts = split(line, separator);
+        if ((int)parts.size() == columns) rows.push_back(parts);
+    }
+    return true;
+}
+
+string twoDecimals(double value) {
+    ostringstream out;
+    out << fixed << setprecision(2) << value;
+    return out.str();
+}
+
+string money(double value) {
+    if (value == (int)value) return "Rs " + to_string((int)value);
+    return "Rs " + twoDecimals(value);
+}
+
+class LinkedList {
+    class Node {
+    public:
+        int data;
+        Node* next;
+        Node(int d) {
+            data = d;
+            next = nullptr;
+        }
+    };
+
+    Node* head;
+    Node* tail;
+    int count;
+
+public:
+    LinkedList() {
+        head = nullptr;
+        tail = nullptr;
+        count = 0;
+    }
+
+    ~LinkedList() {
+        while (head != nullptr) {
+            Node* old = head;
+            head = head->next;
+            delete old;
+        }
+    }
+
+    void add(int value) {
+        Node* node = new Node(value);
+        if (tail == nullptr) head = node;
+        else tail->next = node;
+        tail = node;
+        count++;
+    }
+
+    int size() { return count; }
+
+    int get(int index) {
+        Node* current = head;
+        for (int i = 0; i < index; i++) current = current->next;
+        return current->data;
+    }
+};
