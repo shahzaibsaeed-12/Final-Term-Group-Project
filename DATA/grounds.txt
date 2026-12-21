@@ -1,0 +1,8 @@
+ID|Name|Sport|OffPeakRate|PeakRate|Capacity
+1|Futsal Court|futsal|2500|4000|14
+2|Football Ground|football|5000|7000|22
+3|Cricket Nets|cricket|1500|2500|12
+4|Cricket Ground|cricket|8000|12000|22
+5|Badminton Court|badminton|800|1200|4
+6|Table Tennis|tennis|500|800|4
+7|Snooker Table|snooker|600|1000|4
